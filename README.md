@@ -2,6 +2,8 @@
 
 A REST API for managing personal tasks, with JWT authentication and a React client. Built with Node.js, Express 5, MongoDB and React.
 
+**Live demo:** https://task-manager-rqau.onrender.com (free hosting, so the first request can take up to a minute)
+
 ![Task list with status tabs, search, and priority labels](docs/screenshot.png)
 
 ## Features
